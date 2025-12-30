@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evolução Fitness - Treine com Método, Evolua com Resultado</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              display: ['Outfit', 'Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+            },
+          }
+        }
+      }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Outfit', sans-serif; }
+        
+    @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+    @keyframes fade-in { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+    .animate-fade-in { animation: fade-in 0.8s ease-out forwards; }
+    .accordion-item.active .accordion-content { max-height: 200px; padding-top: 1rem; padding-bottom: 1rem; }
+  
+    </style>
+</head>
+<body>
+    
+              
+              
+              
+              
+              
+              
+
+  <!-- Custom CSS for animations and fonts -->
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+    @keyframes fade-in { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+    .animate-fade-in { animation: fade-in 0.8s ease-out forwards; }
+    .accordion-item.active .accordion-content { max-height: 200px; padding-top: 1rem; padding-bottom: 1rem; }
+  </style>
+
+  <!-- Navbar -->
+  <header id="navbar" class="sticky top-0 z-50 backdrop-blur-md bg-white/80 transition-all duration-300 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+      <div class="flex items-center gap-2">
+        <svg class="w-8 h-8 text-[#2d6a4f]" fill="currentColor" viewBox="0 0 24 24" style="background-color: rgb(255, 255, 255); color: rgb(45, 106, 79); font-size: 16px; font-family: Outfit, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif; padding: 0px; margin: 0px; border-radius: 0px; text-align: start; width: 30.9688px !important; box-sizing: border-box; flex-shrink: 0; flex-grow: 0;"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" class="" style="background-color: rgb(216, 187, 71); color: rgb(45, 106, 79); font-size: 16px; font-family: Outfit, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif; padding: 0px; margin: 0px; border-radius: 0px; text-align: start;"></path></svg>
+        <span class="text-xl font-bold">Evolução Fitness</span>
+      </div>
+      <nav class="hidden md:flex space-x-8" id="section-1-1765662583966">
+        <a href="#hero-section" class="text-gray-600 hover:text-[#2d6a4f] font-medium transition-colors">Início</a>
+        <a href="#features-section" class="text-gray-600 hover:text-[#2d6a4f] font-medium transition-colors">Benefícios</a>
+        <a href="#content-section-5" class="text-gray-600 hover:text-[#2d6a4f] font-medium transition-colors">Como Funciona</a>
+        <a href="#testimonials-section" class="text-gray-600 hover:text-[#2d6a4f] font-medium transition-colors">Depoimentos</a>
+        <a href="#faq-section" class="text-gray-600 hover:text-[#2d6a4f] font-medium transition-colors">FAQ</a>
+      </nav>
+      <a href="#" class="px-6 py-3 bg-gradient-to-r from-[#ff9f1c] to-[#f4c430] text-gray-900 rounded-xl shadow-lg hover:shadow-xl transition-all font-semibold transform hover:scale-105">
+        Agendar aula experimental
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero-section" class="bg-gradient-to-br from-white to-gray-50 py-20 md:py-28 lg:py-32 animate-fade-in">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-center gap-12">
+      <div class="lg:w-3/5 text-center lg:text-left">
+        <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight text-gray-900 mb-4">
+          Treine com método. Evolua com resultado.
+        </h1>
+        <p class="text-lg text-gray-600 leading-relaxed mb-8">
+          Uma academia moderna, com estrutura completa e treinos pensados para quem quer resultado real, não desculpas.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+          <a href="#" class="px-8 py-4 bg-gradient-to-r from-[#ff9f1c] to-[#f4c430] text-gray-900 rounded-xl shadow-lg hover:shadow-xl transition-all font-semibold transform hover:scale-105">
+            👉 Agendar aula experimental
+          </a>
+          <a href="#" class="px-8 py-4 border-2 border-[#2d6a4f] text-[#2d6a4f] rounded-xl hover:bg-[#2d6a4f] hover:text-white transition-all font-semibold transform hover:scale-105">
+            Conheça a metodologia
+          </a>
+        </div>
+      </div>
+      <div class="lg:w-2/5 flex justify-center lg:justify-end">
+        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1200&amp;h=800&amp;fit=crop" alt="Pessoa treinando na academia" class="rounded-3xl shadow-2xl w-full max-w-md lg:max-w-none transform hover:scale-105 transition-transform duration-300">
+      </div>
+    </div>
+  </section>
+
+  <!-- Secondary Hero Section - Para Quem É / Não É -->
+  <section id="secondary-hero-section" class="bg-gray-100 py-16 md:py-24 lg:py-32">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-12">Essa academia é para você que...</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-10">
+        <div class="bg-white rounded-2xl shadow-lg p-8 text-left border-t-4 border-[#2d6a4f] transform hover:scale-105 transition-transform duration-300">
+          <h3 class="text-2xl font-semibold text-gray-900 mb-4">É para você que:</h3>
+          <ul class="list-disc list-inside space-y-3 text-lg text-gray-700">
+            <li>Quer ganhar força, condicionamento ou emagrecer.</li>
+            <li>Busca constância e orientação, não improviso.</li>
+            <li>Já tentou treinar sozinho e não teve resultado.</li>
+            <li>Quer treinar em um ambiente moderno e motivador.</li>
+            <li>Valoriza método, estrutura e acompanhamento.</li>
+          </ul>
+        </div>
+        <div class="bg-white rounded-2xl shadow-lg p-8 text-left border-t-4 border-red-500 transform hover:scale-105 transition-transform duration-300">
+          <h3 class="text-2xl font-semibold text-gray-900 mb-4">Não é para você que:</h3>
+          <ul class="list-disc list-inside space-y-3 text-lg text-gray-700">
+            <li>Procura soluções milagrosas.</li>
+            <li>Não tem compromisso com evolução.</li>
+            <li>Quer apenas “passar o tempo”.</li>
+            <li>Busca desculpas, não resultados.</li>
+            <li>Não valoriza acompanhamento profissional.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section - Problema e Solução -->
+  <section id="features-section" class="bg-white py-16 md:py-24 lg:py-32">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">O Problema das Academias Tradicionais</h2>
+      <p class="text-lg text-gray-600 leading-relaxed mb-12 max-w-3xl mx-auto">
+        Muitas academias falham porque não oferecem o que você realmente precisa para evoluir.
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 mb-16">
+        <div class="bg-red-50 rounded-2xl shadow-sm p-6 md:p-8 text-left transform hover:scale-105 transition-transform duration-300">
+          <div class="flex items-center mb-4">
+            <svg class="w-12 h-12 text-red-600 mr-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+            <h3 class="text-xl font-semibold text-gray-900">Academias Tradicionais</h3>
+          </div>
+          <ul class="list-disc list-inside space-y-3 text-base text-gray-700">
+            <li>Não oferecem orientação clara.</li>
+            <li>Lotam o espaço e esquecem o aluno.</li>
+            <li>Trabalham sem método.</li>
+            <li>Focam apenas em mensalidade, não em resultado.</li>
+            <li>Tornam o treino repetitivo e desmotivador.</li>
+          </ul>
+          <p class="mt-6 text-red-700 font-medium">Treinar sem direção gera frustração. E frustração gera desistência.</p>
+        </div>
+
+        <div class="bg-emerald-50 rounded-2xl shadow-sm p-6 md:p-8 text-left transform hover:scale-105 transition-transform duration-300">
+          <div class="flex items-center mb-4">
+            <svg class="w-12 h-12 text-[#2d6a4f] mr-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+            <h3 class="text-xl font-semibold text-gray-900">Nossa Solução</h3>
+          </div>
+          <p class="text-base text-gray-700 mb-6">Aqui, o treino tem propósito. Criamos um ambiente focado em:</p>
+          <ul class="list-disc list-inside space-y-3 text-base text-gray-700">
+            <li>Performance</li>
+            <li>Saúde</li>
+            <li>Evolução constante</li>
+            <li>Experiência do aluno</li>
+          </ul>
+          <p class="mt-6 text-[#2d6a4f] font-medium">Cada treino é pensado para gerar progresso, segurança e motivação.</p>
+        </div>
+      </div>
+
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Benefícios Principais</h2>
+      <p class="text-lg text-gray-600 leading-relaxed mb-12 max-w-3xl mx-auto">
+        Tudo que você precisa para alcançar seus objetivos de forma eficiente e prazerosa.
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow p-6 md:p-8 flex flex-col items-center text-center transform hover:scale-105 transition-transform duration-300">
+          <svg class="w-12 h-12 text-[#2d6a4f] mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"></path></svg>
+          <h3 class="text-xl font-semibold text-gray-900 mb-2">Estrutura Moderna</h3>
+          <p class="text-base text-gray-600">Equipamentos de ponta e ambiente otimizado para seu treino.</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow p-6 md:p-8 flex flex-col items-center text-center transform hover:scale-105 transition-transform duration-300">
+          <svg class="w-12 h-12 text-[#2d6a4f] mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"></path></svg>
+          <h3 class="text-xl font-semibold text-gray-900 mb-2">Treinos Eficientes</h3>
+          <p class="text-base text-gray-600">Organizados e pensados para máxima performance e resultado.</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow p-6 md:p-8 flex flex-col items-center text-center transform hover:scale-105 transition-transform duration-300">
+          <svg class="w-12 h-12 text-[#2d6a4f] mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+          <h3 class="text-xl font-semibold text-gray-900 mb-2">Ambiente Motivador</h3>
+          <p class="text-base text-gray-600">Limpo, organizado e com energia para você dar o seu melhor.</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow p-6 md:p-8 flex flex-col items-center text-center transform hover:scale-105 transition-transform duration-300">
+          <svg class="w-12 h-12 text-[#2d6a4f] mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg>
+          <h3 class="text-xl font-semibold text-gray-900 mb-2">Acompanhamento Profissional</h3>
+          <p class="text-base text-gray-600">Professores qualificados e dedicados ao seu progresso.</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow p-6 md:p-8 flex flex-col items-center text-center transform hover:scale-105 transition-transform duration-300">
+          <svg class="w-12 h-12 text-[#2d6a4f] mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 14v3m4-3v3m4-3v3M3 21h18M3 10h18M3 7l9-4 9 4M4 10h16v11H4V10z"></path></svg>
+          <h3 class="text-xl font-semibold text-gray-900 mb-2">Metodologia Clara</h3>
+          <p class="text-base text-gray-600">Um plano de evolução bem definido para você alcançar seus objetivos.</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow p-6 md:p-8 flex flex-col items-center text-center transform hover:scale-105 transition-transform duration-300">
+          <svg class="w-12 h-12 text-[#2d6a4f] mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.324 1.118l1.519 4.674c.3.921-.755 1.688-1.539 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.539-1.118l1.519-4.674a1 1 0 00-.324-1.118L2.285 9.101c-.783-.57-.381-1.81.588-1.81h4.915a1 1 0 00.95-.69l1.519-4.674z"></path></svg>
+          <h3 class="text-xl font-semibold text-gray-900 mb-2">Experiência Completa</h3>
+          <p class="text-base text-gray-600">Pensada para quem busca resultados e valoriza seu tempo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Content Section - Como Funciona -->
+  <section id="content-section-5" class="bg-gray-100 py-16 md:py-24 lg:py-32">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Como Funciona a Experiência Evolução Fitness</h2>
+      <p class="text-lg text-gray-600 leading-relaxed mb-12 max-w-3xl mx-auto">
+        Nosso processo é simples, transparente e focado no seu progresso em cada etapa.
+      </p>
+
+      <div class="relative grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <!-- Line connector for larger screens -->
+        <div class="hidden lg:block absolute inset-0 flex items-center justify-center">
+          <div class="w-full h-1 bg-gray-300"></div>
+        </div>
+
+        <div class="relative bg-white rounded-2xl shadow-md p-6 md:p-8 text-center transform hover:scale-105 transition-transform duration-300">
+          <div class="absolute -top-6 left-1/2 -translate-x-1/2 w-12 h-12 bg-[#2d6a4f] text-white rounded-full flex items-center justify-center text-xl font-bold border-4 border-white">
+            1
+          </div>
+          <h3 class="text-xl font-semibold text-gray-900 mt-6 mb-3">Avaliação Inicial</h3>
+          <p class="text-base text-gray-600">Entendimento do seu objetivo e nível atual para um plano personalizado.</p>
+        </div>
+
+        <div class="relative bg-white rounded-2xl shadow-md p-6 md:p-8 text-center transform hover:scale-105 transition-transform duration-300">
+          <div class="absolute -top-6 left-1/2 -translate-x-1/2 w-12 h-12 bg-[#2d6a4f] text-white rounded-full flex items-center justify-center text-xl font-bold border-4 border-white">
+            2
+          </div>
+          <h3 class="text-xl font-semibold text-gray-900 mt-6 mb-3">Direcionamento de Treino</h3>
+          <p class="text-base text-gray-600">Você sabe exatamente o que fazer e por quê, sem dúvidas ou improvisos.</p>
+        </div>
+
+        <div class="relative bg-white rounded-2xl shadow-md p-6 md:p-8 text-center transform hover:scale-105 transition-transform duration-300">
+          <div class="absolute -top-6 left-1/2 -translate-x-1/2 w-12 h-12 bg-[#2d6a4f] text-white rounded-full flex items-center justify-center text-xl font-bold border-4 border-white">
+            3
+          </div>
+          <h3 class="text-xl font-semibold text-gray-900 mt-6 mb-3">Treino com Acompanhamento</h3>
+          <p class="text-base text-gray-600">Execução correta, foco e segurança com o suporte dos nossos profissionais.</p>
+        </div>
+
+        <div class="relative bg-white rounded-2xl shadow-md p-6 md:p-8 text-center transform hover:scale-105 transition-transform duration-300">
+          <div class="absolute -top-6 left-1/2 -translate-x-1/2 w-12 h-12 bg-[#2d6a4f] text-white rounded-full flex items-center justify-center text-xl font-bold border-4 border-white">
+            4
+          </div>
+          <h3 class="text-xl font-semibold text-gray-900 mt-6 mb-3">Evolução Constante</h3>
+          <p class="text-base text-gray-600">Ajustes contínuos para garantir que você sempre esteja progredindo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="testimonials-section" class="bg-white py-16 md:py-24 lg:py-32">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">O que nossos alunos dizem</h2>
+      <p class="text-lg text-gray-600 leading-relaxed mb-12 max-w-3xl mx-auto">
+        Histórias reais de quem transformou seu corpo e sua mente com a Evolução Fitness.
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Testimonial 1 -->
+        <div class="bg-gray-50 rounded-2xl shadow-sm hover:shadow-md transition-shadow p-6 md:p-8 relative transform hover:scale-105 transition-transform duration-300">
+          <svg class="absolute top-6 left-6 w-8 h-8 text-gray-200" fill="currentColor" viewBox="0 0 24 24"><path d="M13.882 17.5a.5.5 0 00.5-.5V10h-3.5a.5.5 0 00-.5.5v7a.5.5 0 00.5.5h3zM10.118 17.5a.5.5 0 01-.5-.5V10h-3.5a.5.5 0 01-.5-.5v7a.5.5 0 01.5.5h3z"></path></svg>
+          <p class="text-lg text-gray-700 leading-relaxed mb-6 relative z-10">
+            "Finalmente encontrei uma academia que se importa com meus resultados. A metodologia é incrível e os professores super atenciosos. Recomendo!"
+          </p>
+          <div class="flex items-center justify-center mt-auto">
+            <img src="https://i.pravatar.cc/100?img=68" alt="Avatar de Ana Silva" class="w-16 h-16 rounded-full mr-4 border-2 border-[#2d6a4f]">
+            <div class="text-left">
+              <p class="font-semibold text-gray-900">Ana Silva</p>
+              <p class="text-sm text-gray-600">Empreendedora</p>
+              <div class="flex text-yellow-400 mt-1">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.324 1.118l1.07 3.292c.3.921-.755 1.688-1.539 1.118l-2.8-2.034a1 1 0 00-1.176 0l-2.8 2.034c-.783.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.324-1.118l-2.8-2.034c-.783-.57-.381-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"></path></svg>
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.324 1.118l1.07 3.292c.3.921-.755 1.688-1.539 1.118l-2.8-2.034a1 1 0 00-1.176 0l-2.8 2.034c-.783.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.324-1.118l-2.8-2.034c-.783-.57-.381-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"></path></svg>
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.324 1.118l1.07 3.292c.3.921-.755 1.688-1.539 1.118l-2.8-2.034a1 1 0 00-1.176 0l-2.8 2.034c-.783.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.324-1.118l-2.8-2.034c-.783-.57-.381-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"></path></svg>
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.324 1.118l1.07 3.292c.3.921-.755 1.688-1.539 1.118l-2.8-2.034a1 1 0 00-1.176 0l-2.8 2.034c-.783.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.324-1.118l-2.8-2.034c-.783-.57-.381-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"></path></svg>
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.324 1.118l1.07 3.292c.3.921-.755 1.688-1.539 1.118l-2.8-2.034a1 1 0 00-1.176 0l-2.8 2.034c-.783.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.324-1.118l-2.8-2.034c-.783-.57-.381-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"></path></svg>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="bg-gray-50 rounded-2xl shadow-sm hover:shadow-md transition-shadow p-6 md:p-8 relative transform hover:scale-105 transition-transform duration-300">
+          <svg class="absolute top-6 left-6 w-8 h-8 text-gray-200" fill="currentColor" viewBox="0 0 24 24"><path d="M13.882 17.5a.5.5 0 00.5-.5V10h-3.5a.5.5 0 00-.5.5v7a.5.5 0 00.5.5h3zM10.118 17.5a.5.5 0 01-.5-.5V10h-3.5a.5.5 0 01-.5-.5v7a.5.5 0 01.5.5h3z"></path></svg>
+          <p class="text-lg text-gray-700 leading-relaxed mb-6 relative z-10">
+            "Eu estava desmotivada com treinos repetitivos. A Evolução Fitness mudou tudo! Treinos dinâmicos e um ambiente que te impulsiona a ir além."
+          </p>
+          <div class="flex items-center justify-center mt-auto">
+            <img src="https://i.pravatar.cc/100?img=69" alt="Avatar de Carlos Mendes" class="w-16 h-16 rounded-full mr-4 border-2 border-[#2d6a4f]">
+            <div class="text-left">
+              <p class="font-semibold text-gray-900">Carlos Mendes</p>
+              <p class="text-sm text-gray-600">Desenvolvedor</p>
+              <div class="flex text-yellow-400 mt-1">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.324 1.118l1.07 3.292c.3.921-.755 1.688-1.539 1.118l-2.8-2.034a1 1 0 00-1.176 0l-2.8 2.034c-.783.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.324-1.118l-2.8-2.034c-.783-.57-.381-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"></path></svg>
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.324 1.118l1.07 3.292c.3.921-.755 1.688-1.539 1.118l-2.8-2.034a1 1 0 00-1.176 0l-2.8 2.034c-.783.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.324-1.118l-2.8-2.034c-.783-.57-.381-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"></path></svg>
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.324 1.118l1.07 3.292c.3.921-.755 1.688-1.539 1.118l-2.8-2.034a1 1 0 00-1.176 0l-2.8 2.034c-.783.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.324-1.118l-2.8-2.034c-.783-.57-.381-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"></path></svg>
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.324 1.118l1.07 3.292c.3.921-.755 1.688-1.539 1.118l-2.8-2.034a1 1 0 00-1.176 0l-2.8 2.034c-.783.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.324-1.118l-2.8-2.034c-.783-.57-.381-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"></path></svg>
+                <svg class="w-4 h-4 text-gray-300" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.324 1.118l1.07 3.292c.3.921-.755 1.688-1.539 1.118l-2.8-2.034a1 1 0 00-1.176 0l-2.8 2.034c-.783.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.324-1.118l-2.8-2.034c-.783-.57-.381-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"></path></svg>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="bg-gray-50 rounded-2xl shadow-sm hover:shadow-md transition-shadow p-6 md:p-8 relative transform hover:scale-105 transition-transform duration-300">
+          <svg class="absolute top-6 left-6 w-8 h-8 text-gray-200" fill="currentColor" viewBox="0 0 24 24"><path d="M13.882 17.5a.5.5 0 00.5-.5V10h-3.5a.5.5 0 00-.5.5v7a.5.5 0 00.5.5h3zM10.118 17.5a.5.5 0 01-.5-.5V10h-3.5a.5.5 0 01-.5-.5v7a.5.5 0 01.5.5h3z"></path></svg>
+          <p class="text-lg text-gray-700 leading-relaxed mb-6 relative z-10">
+            "Eu buscava uma academia com foco em performance e encontrei na Evolução Fitness. Os projetos conceituais me mostraram que eles realmente pensam em cada detalhe."
+          </p>
+          <div class="flex items-center justify-center mt-auto">
+            <img src="https://i.pravatar.cc/100?img=70" alt="Avatar de Mariana Costa" class="w-16 h-16 rounded-full mr-4 border-2 border-[#2d6a4f]">
+            <div class="text-left">
+              <p class="font-semibold text-gray-900">Mariana Costa</p>
+              <p class="text-sm text-gray-600">Arquiteta</p>
+              <div class="flex text-yellow-400 mt-1">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.324 1.118l1.07 3.292c.3.921-.755 1.688-1.539 1.118l-2.8-2.034a1 1 0 00-1.176 0l-2.8 2.034c-.783.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.324-1.118l-2.8-2.034c-.783-.57-.381-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"></path></svg>
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.324 1.118l1.07 3.292c.3.921-.755 1.688-1.539 1.118l-2.8-2.034a1 1 0 00-1.176 0l-2.8 2.034c-.783.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.324-1.118l-2.8-2.034c-.783-.57-.381-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"></path></svg>
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.324 1.118l1.07 3.292c.3.921-.755 1.688-1.539 1.118l-2.8-2.034a1 1 0 00-1.176 0l-2.8 2.034c-.783.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.324-1.118l-2.8-2.034c-.783-.57-.381-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"></path></svg>
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.324 1.118l1.07 3.292c.3.921-.755 1.688-1.539 1.118l-2.8-2.034a1 1 0 00-1.176 0l-2.8 2.034c-.783.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.324-1.118l-2.8-2.034c-.783-.57-.381-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"></path></svg>
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.324 1.118l1.07 3.292c.3.921-.755 1.688-1.539 1.118l-2.8-2.034a1 1 0 00-1.176 0l-2.8 2.034c-.783.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.324-1.118l-2.8-2.034c-.783-.57-.381-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"></path></svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section id="faq-section" class="bg-gray-100 py-16 md:py-24 lg:py-32">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Perguntas Frequentes</h2>
+      <p class="text-lg text-gray-600 leading-relaxed mb-12">
+        Tire suas dúvidas e comece a treinar com confiança.
+      </p>
+
+      <div class="space-y-6 text-left">
+        <!-- FAQ Item 1 -->
+        <div class="bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow p-6 md:p-8 cursor-pointer accordion-item">
+          <div class="flex justify-between items-center">
+            <h3 class="text-xl font-semibold text-gray-900">Qual o diferencial da Evolução Fitness?</h3>
+            <svg class="w-6 h-6 text-[#2d6a4f] transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </div>
+          <div class="accordion-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out text-gray-700">
+            <p class="pt-4">Nosso foco é em metodologia, acompanhamento individualizado e uma estrutura que garante resultados reais. Não somos apenas uma academia, somos um centro de evolução.</p>
+          </div>
+        </div>
+
+        <!-- FAQ Item 2 -->
+        <div class="bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow p-6 md:p-8 cursor-pointer accordion-item">
+          <div class="flex justify-between items-center">
+            <h3 class="text-xl font-semibold text-gray-900">Preciso ter experiência para começar?</h3>
+            <svg class="w-6 h-6 text-[#2d6a4f] transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </div>
+          <div class="accordion-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out text-gray-700">
+            <p class="pt-4">Não! Nossos treinos são adaptados para todos os níveis, desde iniciantes até atletas experientes. Nossa avaliação inicial garante que você comece no ritmo certo.</p>
+          </div>
+        </div>
+
+        <!-- FAQ Item 3 -->
+        <div class="bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow p-6 md:p-8 cursor-pointer accordion-item">
+          <div class="flex justify-between items-center">
+            <h3 class="text-xl font-semibold text-gray-900">Como funciona a aula experimental?</h3>
+            <svg class="w-6 h-6 text-[#2d6a4f] transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </div>
+          <div class="accordion-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out text-gray-700">
+            <p class="pt-4">É uma oportunidade para você conhecer nossa estrutura, nossa metodologia e sentir a energia do nosso ambiente. Agende e venha experimentar!</p>
+          </div>
+        </div>
+
+        <!-- FAQ Item 4 -->
+        <div class="bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow p-6 md:p-8 cursor-pointer accordion-item">
+          <div class="flex justify-between items-center">
+            <h3 class="text-xl font-semibold text-gray-900">Quais são os horários de funcionamento?</h3>
+            <svg class="w-6 h-6 text-[#2d6a4f] transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </div>
+          <div class="accordion-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out text-gray-700">
+            <p class="pt-4">Funcionamos de segunda a sexta, das 6h às 22h, e aos sábados, das 8h às 14h. Domingos e feriados, fechado.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>
+      document.querySelectorAll('.accordion-item').forEach(item => {
+        item.addEventListener('click', () => {
+          item.classList.toggle('active');
+          const icon = item.querySelector('svg');
+          icon.classList.toggle('rotate-180');
+        });
+      });
+    </script>
+  </section>
+
+  <!-- CTA Section -->
+  <section id="cta-section" class="bg-gradient-to-r from-[#2d6a4f] to-[#0f0f0f] py-20 md:py-28 lg:py-32 text-white text-center">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-4xl md:text-5xl font-bold leading-tight mb-6">
+        Pare de adiar. Comece a evoluir hoje!
+      </h2>
+      <p class="text-xl text-gray-200 leading-relaxed mb-10">
+        Agende sua aula experimental e descubra o método que vai transformar seus resultados.
+      </p>
+      <a href="#" class="px-10 py-5 bg-gradient-to-r from-[#ff9f1c] to-[#f4c430] text-gray-900 rounded-xl shadow-lg hover:shadow-xl transition-all font-bold text-lg transform hover:scale-105" target="_self" style="background: linear-gradient(to right, rgb(255, 159, 28), rgb(244, 196, 48)); color: rgb(17, 24, 39); font-size: 14px; font-family: Outfit, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif; font-weight: 700; padding: 20px 24px; margin: 0px; border-radius: 12px; text-align: center; box-sizing: border-box; width: 546px !important; max-width: 100% !important; height: 82px !important;">
+        Quero agendar minha aula experimental
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer id="footer-section" class="bg-gray-900 text-gray-300 py-12 md:py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
+      <div class="col-span-1">
+        <div class="flex items-center gap-2 mb-4">
+          <svg class="w-8 h-8 text-[#2d6a4f]" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>
+          <span class="text-xl font-bold text-white">Evolução Fitness</span>
+        </div>
+        <p class="text-gray-500 text-sm leading-relaxed">© 2024 Evolução Fitness. Todos os direitos reservados.</p>
+      </div>
+
+      <div>
+        <h3 class="text-lg font-semibold text-white mb-4">Navegação</h3>
+        <ul class="space-y-2">
+          <li><a href="#hero-section" class="text-gray-400 hover:text-white transition-colors">Início</a></li>
+          <li class=""><a href="#features-section" class="text-gray-400 hover:text-white transition-colors">Benefícios</a></li>
+          <li><a href="#content-section-5" class="text-gray-400 hover:text-white transition-colors">Como Funciona</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-lg font-semibold text-white mb-4">Legal</h3>
+        <ul class="space-y-2">
+          <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Termos de Serviço</a></li>
+          <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Política de Privacidade</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-lg font-semibold text-white mb-4">Contato</h3>
+        <ul class="space-y-2">
+          <li class="text-gray-400">Rua da Academia, 123 - Cidade</li>
+          <li class="text-gray-400">(XX) XXXX-XXXX</li>
+          <li><a href="mailto:contato@evolucaofitness.com" class="text-gray-400 hover:text-white transition-colors">contato@evolucaofitness.com</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+
+            
+          
+        
+            
+          
+        
+            
+          
+        
+            
+          
+        
+            
+          
+        
+            
+          
+        
+</body>
+</html>
